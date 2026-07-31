@@ -1,0 +1,7 @@
+Stampa Elenco Depositi      22/12/05 17.59.01 
+
+Indirizzo       Città     Telefono        Giac. Min.Tipo Merce      Giacenza Attuale
+Via Delli Santi Torino    0113994944      500       pantaloni       1200            
+Via Sandreani  4Milano    02394949494     200       giacche         4100            
+Via Mestoli  31 Genova    01038484884     600       scarpe          3734            
+Via Giannone 10 Torino    01138484484     1500      scarponi        200             

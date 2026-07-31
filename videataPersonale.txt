@@ -1,0 +1,4 @@
+Stampa Videata Personale    26/03/06 20.13.34 
+
+Nome                Cognome             Città          Telefono       E - Mail            
+Paolo               Satolli             Rivoli         011/54535353   satolli@tin.it      

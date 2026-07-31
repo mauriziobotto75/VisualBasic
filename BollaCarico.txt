@@ -1,0 +1,5 @@
+Sentex s.r.l.
+Via Martiri del Lavoro, 24
+20100          Milano
+Codice         Descrizione          Prz. Unitario          Perc. Iva  Quant. carico
+4          camice          25          20          500

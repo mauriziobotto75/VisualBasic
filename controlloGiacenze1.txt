@@ -1,0 +1,4 @@
+Stampa Elenco Depositi con scorta inferiore giacenza minima           09/03/06 9.21.05 
+
+Indirizzo       Città     Telefono        Giac. Min.Tipo Merce      Giacenza Attuale
+Via Giannone 10 Torino    01138484484     1500      scarponi        1100            

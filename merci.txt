@@ -1,0 +1,7 @@
+Stampa Elenco Merci         22/12/06 17.52.59 
+
+Nome merce      
+pantaloni       
+giacche         
+tailleur        
+camice          

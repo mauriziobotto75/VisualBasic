@@ -1,0 +1,7 @@
+Stampa Elenco Movimenti     22/12/06 17.55.52 
+
+Data movimento  Ora             Quant. carico   Id. Merce       
+24/03/06        15.00.00        300             1               
+10/03/01        16.00.00        200             2               
+10/06/02        17.00.00        400             3               
+10/07/03        16.30.00        500             3               

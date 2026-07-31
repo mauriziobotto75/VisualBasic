@@ -1,0 +1,5 @@
+bncNet  s.r.l.
+C.so Sebastopoli 23
+10100          Torino
+Codice         Descrizione          Prz. Unitario          Perc. Iva  Quant. scarico
+3          tailleur          20          4          200

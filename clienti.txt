@@ -1,0 +1,14 @@
+Stampa Elenco Clienti       22/12/06 17.55.46 
+
+Rag. Soc.           Indirizzo           Città               Telefono  E - Mail            
+Marinigroup s.r.l.  C.so Francia 279    Rivoli              011958525           info@marinigroup.it 
+Santoro s.r.l.      C.so Torino 29      Moncalieri          01149595959         info@santoro.it     
+Toro Assicurazioni  C.so Francia 23     Torino              011949549559        info@toro.it        
+Dylog Italia s.p.a. C.so Bramante 53    Torino              011494949494        info@dylog.it       
+Fiat S.p.a.         C.so Agnelli 200    Torino              011494959595        info@fiat.it        
+bncNet  s.r.l.      C.so Sebastopoli 23 Torino              01139494949494      job@bncnet.it       
+OmicronGroup s.r.l. L.go Dora Colletta 8Torino              01124048799         info@omicrongroup.it
+Microtecnica s.p.a  Via Madama Cristina Torino              011394994494        info@microtecnica.it
+Mediaset s.p.a.     Viale dei Cigni 2   Milano              02939445884         info@mediaset.it    
+Mariangeli s.p.a    Via Fontana 12      Alessandria         0143282845757       mariangeli@tin.it   
+Parliamone s.r.l.   Via Sandri 28       Torino              01189393933         parliamone@tin.it   
